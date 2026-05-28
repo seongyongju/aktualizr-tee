@@ -1,0 +1,9 @@
+build/
+*.o
+*.a
+*.so
+*.ta
+*.elf
+*.map
+*.dmp
+ta_unit_test
